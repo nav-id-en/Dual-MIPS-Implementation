@@ -1,0 +1,25 @@
+C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab8(multi)/LabMultiCycleMIPS/tb_isort/multi_cycle_mips__tb.v {1 {vlog -work work -vopt -stats=none C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab8(multi)/LabMultiCycleMIPS/tb_isort/multi_cycle_mips__tb.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module multi_cycle_mips__tb
+-- Compiling module async_mem
+
+Top level modules:
+	multi_cycle_mips__tb
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab8(multi)/LabMultiCycleMIPS/tb_advanced/multi_cycle_mips__tb_advanced.v {1 {vlog -work work -vopt -stats=none C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab8(multi)/LabMultiCycleMIPS/tb_advanced/multi_cycle_mips__tb_advanced.v
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module multi_cycle_mips__tb_advanced
+-- Compiling module async_mem
+
+Top level modules:
+	multi_cycle_mips__tb_advanced
+
+} {} {}} C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab8(multi)/LabMultiCycleMIPS/tb_basic/multi_cycle_mips__tb_basic.v {1 {vlog -work work -vopt -stats=none {C:\Users\USER\OneDrive\Desktop\courses-term4\architec\lab8(multi)\LabMultiCycleMIPS\tb_basic\multi_cycle_mips__tb_basic.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module multi_cycle_mips__tb_basic
+-- Compiling module async_mem
+
+Top level modules:
+	multi_cycle_mips__tb_basic
+
+} {} {}}
